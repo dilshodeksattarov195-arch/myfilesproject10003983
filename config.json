@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "smsdender",
+        "uuid": 38308494,
+        "checksum": "wvhuih"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": false,
+        "mode": "production"
+    }
+}
